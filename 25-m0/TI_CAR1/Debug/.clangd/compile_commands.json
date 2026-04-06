@@ -1,0 +1,97 @@
+[
+   {
+      "directory" : "C:/Users/16262/workspace_ccstheia/TI_CAR1/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/Debug\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/BSP/Inc\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/APP/Inc\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/DMP\" -DMPU6050 -DMOTION_DRIVER_TARGET_MSPM0 -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c++/v1\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/lib/clang/18/include\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c\" -xc",
+      "file"      : "C:/Users/16262/workspace_ccstheia/TI_CAR1/APP/Src/Interrupt.c"
+   },
+   {
+      "directory" : "C:/Users/16262/workspace_ccstheia/TI_CAR1/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/Debug\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/BSP/Inc\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/APP/Inc\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/DMP\" -DMPU6050 -DMOTION_DRIVER_TARGET_MSPM0 -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c++/v1\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/lib/clang/18/include\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c\" -xc",
+      "file"      : "C:/Users/16262/workspace_ccstheia/TI_CAR1/APP/Src/Task_App.c"
+   },
+   {
+      "directory" : "C:/Users/16262/workspace_ccstheia/TI_CAR1/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/Debug\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/BSP/Inc\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/APP/Inc\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/DMP\" -DMPU6050 -DMOTION_DRIVER_TARGET_MSPM0 -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c++/v1\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/lib/clang/18/include\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c\" -xc",
+      "file"      : "C:/Users/16262/workspace_ccstheia/TI_CAR1/BSP/Src/ADC.c"
+   },
+   {
+      "directory" : "C:/Users/16262/workspace_ccstheia/TI_CAR1/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/Debug\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/BSP/Inc\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/APP/Inc\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/DMP\" -DMPU6050 -DMOTION_DRIVER_TARGET_MSPM0 -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c++/v1\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/lib/clang/18/include\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c\" -xc",
+      "file"      : "C:/Users/16262/workspace_ccstheia/TI_CAR1/BSP/Src/Key_Led.c"
+   },
+   {
+      "directory" : "C:/Users/16262/workspace_ccstheia/TI_CAR1/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/Debug\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/BSP/Inc\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/APP/Inc\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/DMP\" -DMPU6050 -DMOTION_DRIVER_TARGET_MSPM0 -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c++/v1\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/lib/clang/18/include\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c\" -xc",
+      "file"      : "C:/Users/16262/workspace_ccstheia/TI_CAR1/BSP/Src/MPU6050.c"
+   },
+   {
+      "directory" : "C:/Users/16262/workspace_ccstheia/TI_CAR1/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/Debug\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/BSP/Inc\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/APP/Inc\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/DMP\" -DMPU6050 -DMOTION_DRIVER_TARGET_MSPM0 -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c++/v1\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/lib/clang/18/include\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c\" -xc",
+      "file"      : "C:/Users/16262/workspace_ccstheia/TI_CAR1/BSP/Src/Motor.c"
+   },
+   {
+      "directory" : "C:/Users/16262/workspace_ccstheia/TI_CAR1/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/Debug\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/BSP/Inc\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/APP/Inc\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/DMP\" -DMPU6050 -DMOTION_DRIVER_TARGET_MSPM0 -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c++/v1\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/lib/clang/18/include\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c\" -xc",
+      "file"      : "C:/Users/16262/workspace_ccstheia/TI_CAR1/BSP/Src/No_Mcu_Ganv_Grayscale_Sensor.c"
+   },
+   {
+      "directory" : "C:/Users/16262/workspace_ccstheia/TI_CAR1/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/Debug\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/BSP/Inc\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/APP/Inc\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/DMP\" -DMPU6050 -DMOTION_DRIVER_TARGET_MSPM0 -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c++/v1\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/lib/clang/18/include\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c\" -xc",
+      "file"      : "C:/Users/16262/workspace_ccstheia/TI_CAR1/BSP/Src/OLED.c"
+   },
+   {
+      "directory" : "C:/Users/16262/workspace_ccstheia/TI_CAR1/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/Debug\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/BSP/Inc\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/APP/Inc\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/DMP\" -DMPU6050 -DMOTION_DRIVER_TARGET_MSPM0 -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c++/v1\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/lib/clang/18/include\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c\" -xc",
+      "file"      : "C:/Users/16262/workspace_ccstheia/TI_CAR1/BSP/Src/OLED_Font.c"
+   },
+   {
+      "directory" : "C:/Users/16262/workspace_ccstheia/TI_CAR1/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/Debug\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/BSP/Inc\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/APP/Inc\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/DMP\" -DMPU6050 -DMOTION_DRIVER_TARGET_MSPM0 -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c++/v1\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/lib/clang/18/include\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c\" -xc",
+      "file"      : "C:/Users/16262/workspace_ccstheia/TI_CAR1/BSP/Src/PID.c"
+   },
+   {
+      "directory" : "C:/Users/16262/workspace_ccstheia/TI_CAR1/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/Debug\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/BSP/Inc\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/APP/Inc\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/DMP\" -DMPU6050 -DMOTION_DRIVER_TARGET_MSPM0 -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c++/v1\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/lib/clang/18/include\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c\" -xc",
+      "file"      : "C:/Users/16262/workspace_ccstheia/TI_CAR1/BSP/Src/PID_IQMath.c"
+   },
+   {
+      "directory" : "C:/Users/16262/workspace_ccstheia/TI_CAR1/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/Debug\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/BSP/Inc\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/APP/Inc\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/DMP\" -DMPU6050 -DMOTION_DRIVER_TARGET_MSPM0 -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c++/v1\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/lib/clang/18/include\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c\" -xc",
+      "file"      : "C:/Users/16262/workspace_ccstheia/TI_CAR1/BSP/Src/Serial.c"
+   },
+   {
+      "directory" : "C:/Users/16262/workspace_ccstheia/TI_CAR1/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/Debug\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/BSP/Inc\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/APP/Inc\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/DMP\" -DMPU6050 -DMOTION_DRIVER_TARGET_MSPM0 -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c++/v1\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/lib/clang/18/include\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c\" -xc",
+      "file"      : "C:/Users/16262/workspace_ccstheia/TI_CAR1/BSP/Src/SysTick.c"
+   },
+   {
+      "directory" : "C:/Users/16262/workspace_ccstheia/TI_CAR1/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/Debug\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/BSP/Inc\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/APP/Inc\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/DMP\" -DMPU6050 -DMOTION_DRIVER_TARGET_MSPM0 -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c++/v1\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/lib/clang/18/include\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c\" -xc",
+      "file"      : "C:/Users/16262/workspace_ccstheia/TI_CAR1/BSP/Src/Task.c"
+   },
+   {
+      "directory" : "C:/Users/16262/workspace_ccstheia/TI_CAR1/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/Debug\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/BSP/Inc\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/APP/Inc\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/DMP\" -DMPU6050 -DMOTION_DRIVER_TARGET_MSPM0 -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c++/v1\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/lib/clang/18/include\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c\" -xc",
+      "file"      : "C:/Users/16262/workspace_ccstheia/TI_CAR1/BSP/Src/Tracker.c"
+   },
+   {
+      "directory" : "C:/Users/16262/workspace_ccstheia/TI_CAR1/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/Debug\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/BSP/Inc\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/APP/Inc\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/DMP\" -DMPU6050 -DMOTION_DRIVER_TARGET_MSPM0 -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c++/v1\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/lib/clang/18/include\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c\" -xc",
+      "file"      : "C:/Users/16262/workspace_ccstheia/TI_CAR1/DMP/inv_mpu.c"
+   },
+   {
+      "directory" : "C:/Users/16262/workspace_ccstheia/TI_CAR1/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/Debug\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/BSP/Inc\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/APP/Inc\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/DMP\" -DMPU6050 -DMOTION_DRIVER_TARGET_MSPM0 -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c++/v1\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/lib/clang/18/include\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c\" -xc",
+      "file"      : "C:/Users/16262/workspace_ccstheia/TI_CAR1/DMP/inv_mpu_dmp_motion_driver.c"
+   },
+   {
+      "directory" : "C:/Users/16262/workspace_ccstheia/TI_CAR1/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/Debug\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/BSP/Inc\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/APP/Inc\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/DMP\" -DMPU6050 -DMOTION_DRIVER_TARGET_MSPM0 -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c++/v1\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/lib/clang/18/include\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c\" -xc",
+      "file"      : "C:/Users/16262/workspace_ccstheia/TI_CAR1/Debug/ti_msp_dl_config.c"
+   },
+   {
+      "directory" : "C:/Users/16262/workspace_ccstheia/TI_CAR1/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/Debug\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source/third_party/CMSIS/Core/Include\" -I\"C:/ti/mspm0_sdk_2_05_01_00/source\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/BSP/Inc\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/APP/Inc\" -I\"C:/Users/16262/workspace_ccstheia/TI_CAR1/DMP\" -DMPU6050 -DMOTION_DRIVER_TARGET_MSPM0 -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c++/v1\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/lib/clang/18/include\" -isystem\"F:/mspm0/ccs/tools/compiler/ti-cgt-armllvm_4.0.3.LTS/include/c\" -xc",
+      "file"      : "C:/Users/16262/workspace_ccstheia/TI_CAR1/main.c"
+   }
+]

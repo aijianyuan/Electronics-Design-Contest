@@ -1,0 +1,146 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "TI_CAR",
+            "type": "ccs-debug",
+            "request": "launch",
+            "projectInfo": {
+                "name": "TI_CAR",
+                "resourceId": "/TI_CAR/APP/Src/Task_App.c"
+            },
+            "debuggerSettings": {
+                "targetConfigs/MSPM0G3507.ccxml": {
+                    "Texas Instruments XDS110 USB Debug Probe_0/CORTEX_M0P": {
+                        "data": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\" ?>\n<PropertyValues/>\n"
+                    }
+                }
+            }
+        },
+        {
+            "name": "TI_CAR (1)",
+            "type": "ccs-debug",
+            "request": "launch",
+            "projectInfo": {
+                "name": "TI_CAR",
+                "resourceId": "/TI_CAR"
+            },
+            "connections": [
+                {
+                    "name": "Texas Instruments XDS110 USB Debug Probe_0",
+                    "cores": [
+                        {
+                            "name": "CORTEX_M0P",
+                            "debuggerSettings": {
+                                "data": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\" ?>\n<PropertyValues/>\n"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "TI_CAR (2)",
+            "type": "ccs-debug",
+            "request": "launch",
+            "projectInfo": {
+                "name": "TI_CAR",
+                "resourceId": "/TI_CAR/empty.syscfg"
+            }
+        },
+        {
+            "name": "TI_CAR (3)",
+            "type": "ccs-debug",
+            "request": "launch",
+            "projectInfo": {
+                "name": "TI_CAR",
+                "resourceId": "/TI_CAR/BSP/Src/OLED.c"
+            }
+        },
+        {
+            "name": "TI_CAR (4)",
+            "type": "ccs-debug",
+            "request": "launch",
+            "projectInfo": {
+                "name": "TI_CAR",
+                "resourceId": "/TI_CAR/BSP/Inc/Serial.h"
+            }
+        },
+        {
+            "name": "TI_CAR (5)",
+            "type": "ccs-debug",
+            "request": "launch",
+            "projectInfo": {
+                "name": "TI_CAR",
+                "resourceId": "/TI_CAR/BSP/Src/MPU6050.c"
+            }
+        },
+        {
+            "name": "TI_CAR (6)",
+            "type": "ccs-debug",
+            "request": "launch",
+            "projectInfo": {
+                "name": "TI_CAR",
+                "resourceId": "/TI_CAR/main.c"
+            }
+        },
+        {
+            "name": "TI_CAR (7)",
+            "type": "ccs-debug",
+            "request": "launch",
+            "projectInfo": {
+                "name": "TI_CAR",
+                "resourceId": "/TI_CAR/Debug/ti_msp_dl_config.h"
+            }
+        },
+        {
+            "name": "TI_CAR (8)",
+            "type": "ccs-debug",
+            "request": "launch",
+            "projectInfo": {
+                "name": "TI_CAR",
+                "resourceId": "/TI_CAR/BSP"
+            }
+        },
+        {
+            "name": "TI_CAR (9)",
+            "type": "ccs-debug",
+            "request": "launch",
+            "projectInfo": {
+                "name": "TI_CAR",
+                "resourceId": "/TI_CAR/APP/Src/Interrupt.c"
+            }
+        },
+        {
+            "name": "TI_CAR (10)",
+            "type": "ccs-debug",
+            "request": "launch",
+            "projectInfo": {
+                "name": "TI_CAR",
+                "resourceId": "/TI_CAR/BSP/Src/Motor.c"
+            }
+        },
+        {
+            "name": "TI_CAR (11)",
+            "type": "ccs-debug",
+            "request": "launch",
+            "projectInfo": {
+                "name": "TI_CAR",
+                "resourceId": "/TI_CAR/__ccs_2_generatedBinaries"
+            },
+            "connections": [
+                {
+                    "name": "Texas Instruments XDS110 USB Debug Probe_0",
+                    "cores": [
+                        {
+                            "name": "CORTEX_M0P",
+                            "debuggerSettings": {
+                                "data": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\" ?>\n<PropertyValues/>\n"
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
